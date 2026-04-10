@@ -1,0 +1,8 @@
+build/
+bin/
+dist/
+*.exe
+*.dll
+*.so
+
+Graphics/
